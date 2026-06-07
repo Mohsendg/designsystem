@@ -1,0 +1,44 @@
+/* Clinic Design System — Design Tokens
+ * Modern Clinical · FA/EN
+ * Import once at the root of your app. */
+
+:root {
+  /* Brand */
+  --color-primary-900:#06302E; --color-primary-700:#0E4C4A;
+  --color-primary-500:#2A6F6B; --color-primary-200:#A9C9C5; --color-primary-50:#EAF3F1;
+  --color-accent-600:#B0824F; --color-accent-400:#C9A77C; --color-accent-100:#F1E6D7;
+
+  /* Neutral */
+  --color-ink:#15201E; --color-ink-soft:#46524F; --color-line:#E2E0DA;
+  --color-surface:#FFFFFF; --color-bg:#FAF8F5; --color-bg-alt:#F2EFE9;
+
+  /* Semantic */
+  --color-success:#2E7D5B; --color-warning:#C08A2D; --color-danger:#B23A3A; --color-info:#2A6F6B;
+
+  /* Radius */
+  --radius-sm:6px; --radius-md:12px; --radius-lg:20px; --radius-pill:999px;
+
+  /* Spacing (8px base) */
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:24px;
+  --space-6:32px; --space-8:48px; --space-10:64px; --space-12:96px; --space-16:128px;
+
+  /* Shadow (petrol-tinted) */
+  --shadow-xs:0 1px 2px rgba(6,48,46,.06);
+  --shadow-sm:0 4px 12px rgba(6,48,46,.08);
+  --shadow-md:0 12px 32px rgba(6,48,46,.10);
+  --shadow-lg:0 24px 60px rgba(6,48,46,.14);
+
+  /* Type */
+  --font-display:"Fraunces","Morabba",serif;
+  --font-body:"Inter","Estedad",system-ui,sans-serif;
+
+  /* Type scale */
+  --text-display:3.5rem; --text-h1:2.5rem; --text-h2:1.95rem; --text-h3:1.56rem;
+  --text-lead:1.25rem; --text-body:1.06rem; --text-small:0.875rem; --text-overline:0.78rem;
+}
+
+/* RTL: swap display/body to Persian-first families */
+[dir="rtl"] {
+  --font-display:"Morabba","Fraunces",serif;
+  --font-body:"Estedad","Inter",sans-serif;
+}

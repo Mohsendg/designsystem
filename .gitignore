@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build
+.next/
+dist/
+build/
+
+# Patient & clinic media — NEVER commit (privacy + consent)
+*.mp4
+*.webm
+*.mov
+media/
+patients/
+before-after/
+
+# Env & secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
